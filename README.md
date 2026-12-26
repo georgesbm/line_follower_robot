@@ -94,7 +94,7 @@ line-follower-robot/
 
 ## Author
 
-**George**
+**George Sunibabu**
 
 Electronics and Communication Engineering
 
